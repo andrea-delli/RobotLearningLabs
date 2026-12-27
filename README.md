@@ -113,7 +113,7 @@ This project has been developed in collaboration with my colleagues [Giorgia Mod
 1. **Clone the Repository:**
 
    ```bash
-   git clone https://github.com/RonPlusSign/RobotLearningLabs.git
+   git clone https://github.com/andrea-delli/RobotLearningLabs.git
    cd RobotLearningLabs
    ```
 

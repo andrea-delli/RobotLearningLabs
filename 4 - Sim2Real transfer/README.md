@@ -30,7 +30,7 @@ Since we cannot provide the real-world hardware for testing, the real-world depl
 ### Installation
 
 ```bash
-git clone https://github.com/RonPlusSign/RobotLearningLabs.git
+git clone https://github.com/andrea-delli/RobotLearningLabs.git
 cd "RobotLearningLabs/4 - Sim2Real transfer"
 pip install -r requirements.txt
 ```
